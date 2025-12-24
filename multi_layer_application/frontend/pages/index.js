@@ -16,7 +16,7 @@ export default function Home() {
 
     return (
         <div>
-            <h1>Data List</h1>
+            <h1>Data List: ---</h1>
             <DataForm onDataAdded={fetchData} />
             <ul>
                 {data.map(item => (
